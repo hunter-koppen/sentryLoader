@@ -4,13 +4,29 @@
         xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
     <name>Sentry Loader</name>
-    <description>My widget description</description>
+    <description/>
     <icon/>
     <properties>
         <propertyGroup caption="General">
-            <property key="sampleText" type="string" required="false">
-                <caption>Default value</caption>
-                <description>Sample text input</description>
+            <property key="dsn" type="expression" defaultValue="" required="true">
+                <caption>DSN</caption>
+                <description>DSN of the Sentry project.</description>
+                <returnType type="String" />
+            </property>
+            <property key="environment" type="expression" defaultValue="" required="false">
+                <caption>Environment</caption>
+                <description>Environment of the Sentry project.</description>
+                <returnType type="String" />
+            </property>
+            <property key="release" type="expression" defaultValue="" required="false">
+                <caption>Release</caption>
+                <description>Release of the Sentry project.</description>
+                <returnType type="String" />
+            </property>
+            <property key="debug" type="expression" defaultValue="true" required="false">
+                <caption>Debug</caption>
+                <description>Debug mode of the Sentry project.</description>
+                <returnType type="Boolean" />
             </property>
         </propertyGroup>
     </properties>
